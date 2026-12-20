@@ -1,0 +1,25 @@
+{
+  "name": "ci-cd-syllabus-sem3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashrajgadilkar191-gif/CI-CD-Syllabus-Sem3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yashrajgadilkar191-gif/CI-CD-Syllabus-Sem3/issues"
+  },
+  "homepage": "https://github.com/yashrajgadilkar191-gif/CI-CD-Syllabus-Sem3#readme"
+}
